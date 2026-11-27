@@ -1,3 +1,7 @@
 @host = http://localhost:3000
 
-get {{host}}/api/invoices
+### Buscar faturas
+GET {{host}}/api/invoices
+
+### Buscar fatura pelo identificador
+GET {{host}}/api/invoices/1
